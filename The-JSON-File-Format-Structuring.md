@@ -37,8 +37,8 @@ List of headers and what does what:
 
 * Tiles : List of all tiles
 * * <Tile Name> : ID of the tile
-* * * Terrain : Integer values representing the terrain type in the tile. The values are in an array of four number, each number corresponding to 1/4th of the tile. The positive integer specifies which terrain type it is, according to the order of the listed terrain types (if the terrains are a,b,c ; then 0 means no terrain, 1 means a, 2 means b, and 3 means c).
-If the tile is not marked within the rough, instead of 0 the no-terrain area is marked with -1.
+* * * Terrain : Integer values representing the terrain type in the tile. The values are in an array of four number, each number corresponding to 1/4th of the tile. The positive integer specifies which terrain type it is, according to the order of the listed terrain types (if the terrains are a,b,c ; then 0 means a, 1 means b, and 2 means c).
+If the tile is not marked with terrain, the area is marked with -1.
 
 ***
 
